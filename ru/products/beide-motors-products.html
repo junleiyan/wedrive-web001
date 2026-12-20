@@ -50,26 +50,116 @@
     </script>
 
     <!-- Schema.org B2B Collection & Organization Structured Data (Zero Ecommerce/Price Tags) -->
-    <script type="application/ld+json">
+   <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org/",
-      "@graph": [
+      "@type": "Organization",
+      "@id": "https://www.wedrivepower.com/#organization",
+      "name": "WE DRIVE HONGKONG LIMITED",
+      "alternateName": "WeDrivePower",
+      "url": "https://www.wedrivepower.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.wedrivepower.com/images/logo.png"
+      },
+      "description": "Глобальный B2B-поставщик электродвигателей Siemens, Beide и высокоэффективных двигателей из Китая для промышленных систем привода и передачи мощности.",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+86-155-0280-4645",
+        "email": "james@wedrivepower.com",
+        "contactType": "sales"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.wedrivepower.com/#website",
+      "url": "https://www.wedrivepower.com/",
+      "name": "WeDrivePower",
+      "publisher": {
+        "@id": "https://www.wedrivepower.com/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.wedrivepower.com/ru/products/beide-motors-products/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "CollectionPage",
-          "name": "Каталог промышленных электродвигателей Siemens & Beide",
-          "description": "Изучите полный каталог электродвигателей Beide — дочернего бренда Siemens, включая международные экспортные серии IE3/IE4 (1TL0003, 1TL0004), стандартные OEM-серии для Китая (1TL0001, 1LE0), частотно-регулируемые (YVF2) и взрывозащищенные электродвигатели.",
-          "url": "https://www.wedrivepower.com/ru/products/beide-motors-products/"
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://www.wedrivepower.com/ru/"
         },
         {
-          "@type": "Organization",
-          "name": "WE DRIVE HONGKONG LIMITED",
-          "url": "https://www.wedrivepower.com/ru/",
-          "logo": "https://www.wedrivepower.com/images/logo.png",
-          "description": "Глобальный B2B-поставщик siemens motor supplier, beide motor supplier и china high efficiency motor supplier для промышленных систем привода."
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Продукция",
+          "item": "https://www.wedrivepower.com/ru/products/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Электродвигатели Siemens & Beide",
+          "item": "https://www.wedrivepower.com/ru/products/beide-motors-products/"
+        }
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.wedrivepower.com/ru/products/beide-motors-products/#collectionpage",
+      "url": "https://www.wedrivepower.com/ru/products/beide-motors-products/",
+      "name": "Каталог промышленных электродвигателей Siemens & Beide",
+      "description": "Ознакомьтесь с полным каталогом электродвигателей Beide, суббренда Siemens: экспортные двигатели IE3/IE4 (1TL0003, 1TL0004), стандартные OEM-двигатели Китая (1TL0001, 1LE0), двигатели с частотным регулированием VFD (YVF2) и взрывозащищенные электродвигатели.",
+      "inLanguage": "ru",
+      "isPartOf": {
+        "@id": "https://www.wedrivepower.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.wedrivepower.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://www.wedrivepower.com/ru/products/beide-motors-products/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.wedrivepower.com/ru/products/beide-motors-products/#itemlist"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://www.wedrivepower.com/ru/products/beide-motors-products/#itemlist",
+      "name": "Серии электродвигателей Siemens-Beide",
+      "numberOfItems": 4,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Стандартные электродвигатели Beide 1TL0001, 1LE0001/1LE0003 и GB 18613",
+          "url": "https://www.wedrivepower.com/ru/products/beide-1tl0001-ie2-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Электродвигатели Siemens-Beide 1TL0003 IE3, 1TL0004 IE4 и экспортные двигатели 50/60 Гц",
+          "url": "https://www.wedrivepower.com/ru/products/beide-1tl0003-ie3-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Частотно-регулируемые электродвигатели Beide YVF2 (VFD)",
+          "url": "https://www.wedrivepower.com/ru/products/beide-yvf2-vfd-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Взрывозащищенные электродвигатели Beide",
+          "url": "https://www.wedrivepower.com/ru/products/beide-explosion-proof-motors/"
         }
       ]
     }
-    </script>
+  ]
+}
+</script>
 
     <style>
         #main .datacard-wrapper { font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 1440px; margin: 0 auto; padding: 10px 20px; }
