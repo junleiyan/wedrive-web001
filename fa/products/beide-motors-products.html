@@ -50,26 +50,116 @@
     </script>
 
     <!-- Schema.org B2B Collection & Organization Structured Data (Zero Ecommerce/Price Tags) -->
-    <script type="application/ld+json">
+   <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org/",
-      "@graph": [
+      "@type": "Organization",
+      "@id": "https://www.wedrivepower.com/#organization",
+      "name": "WE DRIVE HONGKONG LIMITED",
+      "alternateName": "WeDrivePower",
+      "url": "https://www.wedrivepower.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.wedrivepower.com/images/logo.png"
+      },
+      "description": "تأمین‌کننده جهانی B2B الکتروموتورهای زیمنس (Siemens)، الکتروموتورهای Beide و الکتروموتورهای با راندمان بالا از چین برای سیستم‌های انتقال قدرت صنعتی.",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+86-155-0280-4645",
+        "email": "james@wedrivepower.com",
+        "contactType": "sales"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.wedrivepower.com/#website",
+      "url": "https://www.wedrivepower.com/",
+      "name": "WeDrivePower",
+      "publisher": {
+        "@id": "https://www.wedrivepower.com/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.wedrivepower.com/fa/products/beide-motors-products/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "CollectionPage",
-          "name": "کاتالوگ الکتروموتورهای صنعتی زیمنس و بایده (Siemens & Beide)",
-          "description": "مشاهده کاتالوگ کامل الکتروموتورهای برند زیرمجموعه زیمنس یعنی بایده (Beide)، شامل الکتروموتورهای صادراتی پربازده IE3/IE4 (1TL0003, 1TL0004)، الکتروموتورهای استاندارد OEM چین (1TL0001, 1LE0)، موتورهای اینورتری VFD (YVF2) و موتورهای ضد انفجار.",
-          "url": "https://www.wedrivepower.com/fa/products/beide-motors-products/"
+          "@type": "ListItem",
+          "position": 1,
+          "name": "خانه",
+          "item": "https://www.wedrivepower.com/fa/"
         },
         {
-          "@type": "Organization",
-          "name": "WE DRIVE HONGKONG LIMITED",
-          "url": "https://www.wedrivepower.com/fa/",
-          "logo": "https://www.wedrivepower.com/images/logo.png",
-          "description": "تامین‌کننده جهانی B2B، siemens motor supplier، beide motor supplier و china high efficiency motor supplier برای سیستم‌های انتقال قدرت صنعتی."
+          "@type": "ListItem",
+          "position": 2,
+          "name": "محصولات",
+          "item": "https://www.wedrivepower.com/fa/products/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "الکتروموتورهای Siemens & Beide",
+          "item": "https://www.wedrivepower.com/fa/products/beide-motors-products/"
+        }
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.wedrivepower.com/fa/products/beide-motors-products/#collectionpage",
+      "url": "https://www.wedrivepower.com/fa/products/beide-motors-products/",
+      "name": "کاتالوگ الکتروموتورهای صنعتی Siemens & Beide",
+      "description": "کاتالوگ کامل الکتروموتورهای Beide، برند زیرمجموعه زیمنس (Siemens) را بررسی کنید؛ شامل الکتروموتورهای صادراتی IE3/IE4 (1TL0003، 1TL0004)، الکتروموتورهای استاندارد OEM چین (1TL0001، 1LE0)، الکتروموتورهای اینورتر VFD (YVF2) و الکتروموتورهای ضدانفجار.",
+      "inLanguage": "fa",
+      "isPartOf": {
+        "@id": "https://www.wedrivepower.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.wedrivepower.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://www.wedrivepower.com/fa/products/beide-motors-products/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.wedrivepower.com/fa/products/beide-motors-products/#itemlist"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://www.wedrivepower.com/fa/products/beide-motors-products/#itemlist",
+      "name": "سری الکتروموتورهای Siemens-Beide",
+      "numberOfItems": 4,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "الکتروموتورهای استاندارد Beide 1TL0001، 1LE0001/1LE0003 و GB 18613",
+          "url": "https://www.wedrivepower.com/fa/products/beide-1tl0001-ie2-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "الکتروموتورهای Siemens-Beide 1TL0003 IE3، 1TL0004 IE4 و الکتروموتورهای صادراتی 50Hz/60Hz",
+          "url": "https://www.wedrivepower.com/fa/products/beide-1tl0003-ie3-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "الکتروموتورهای اینورتر VFD سری Beide YVF2",
+          "url": "https://www.wedrivepower.com/fa/products/beide-yvf2-vfd-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "الکتروموتورهای ضدانفجار Beide",
+          "url": "https://www.wedrivepower.com/fa/products/beide-explosion-proof-motors/"
         }
       ]
     }
-    </script>
+  ]
+}
+</script>
 
     <style>
         #main .datacard-wrapper { font-family: Tahoma, Arial, sans-serif; line-height: 1.7; color: #333; max-width: 1440px; margin: 0 auto; padding: 10px 20px; }
