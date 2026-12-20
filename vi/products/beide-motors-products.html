@@ -50,26 +50,116 @@
     </script>
 
     <!-- Schema.org B2B Collection & Organization Structured Data (Zero Ecommerce/Price Tags) -->
-    <script type="application/ld+json">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org/",
-      "@graph": [
+      "@type": "Organization",
+      "@id": "https://www.wedrivepower.com/#organization",
+      "name": "WE DRIVE HONGKONG LIMITED",
+      "alternateName": "WeDrivePower",
+      "url": "https://www.wedrivepower.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.wedrivepower.com/images/logo.png"
+      },
+      "description": "Nhà cung cấp B2B toàn cầu động cơ Siemens, động cơ Beide và động cơ hiệu suất cao Trung Quốc cho ngành truyền động công nghiệp.",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+86-155-0280-4645",
+        "email": "james@wedrivepower.com",
+        "contactType": "sales"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.wedrivepower.com/#website",
+      "url": "https://www.wedrivepower.com/",
+      "name": "WeDrivePower",
+      "publisher": {
+        "@id": "https://www.wedrivepower.com/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.wedrivepower.com/vi/products/beide-motors-products/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "CollectionPage",
-          "name": "Danh Mục Động Cơ Điện Công Nghiệp Siemens & Beide",
-          "description": "Khám phá danh mục đầy đủ động cơ điện Beide — thương hiệu con của Siemens, bao gồm dòng xuất khẩu quốc tế IE3/IE4 (1TL0003, 1TL0004), dòng tiêu chuẩn OEM Trung Quốc (1TL0001, 1LE0), động cơ biến tần (YVF2) và động cơ phòng nổ.",
-          "url": "https://www.wedrivepower.com/vi/products/beide-motors-products/"
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Trang chủ",
+          "item": "https://www.wedrivepower.com/vi/"
         },
         {
-          "@type": "Organization",
-          "name": "WE DRIVE HONGKONG LIMITED",
-          "url": "https://www.wedrivepower.com/vi/",
-          "logo": "https://www.wedrivepower.com/images/logo.png",
-          "description": "Nhà cung cấp B2B toàn cầu Siemens motor supplier, Beide motor supplier và China high efficiency motor supplier cho hệ thống truyền động công nghiệp."
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sản phẩm",
+          "item": "https://www.wedrivepower.com/vi/products/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Động cơ Siemens & Beide",
+          "item": "https://www.wedrivepower.com/vi/products/beide-motors-products/"
+        }
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.wedrivepower.com/vi/products/beide-motors-products/#collectionpage",
+      "url": "https://www.wedrivepower.com/vi/products/beide-motors-products/",
+      "name": "Danh mục động cơ điện công nghiệp Siemens & Beide",
+      "description": "Khám phá danh mục đầy đủ các dòng động cơ điện Beide, thương hiệu con của Siemens, bao gồm động cơ xuất khẩu IE3/IE4 (1TL0003, 1TL0004), động cơ tiêu chuẩn OEM Trung Quốc (1TL0001, 1LE0), động cơ biến tần VFD (YVF2) và động cơ phòng nổ.",
+      "inLanguage": "vi",
+      "isPartOf": {
+        "@id": "https://www.wedrivepower.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.wedrivepower.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://www.wedrivepower.com/vi/products/beide-motors-products/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.wedrivepower.com/vi/products/beide-motors-products/#itemlist"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://www.wedrivepower.com/vi/products/beide-motors-products/#itemlist",
+      "name": "Các dòng động cơ Siemens-Beide",
+      "numberOfItems": 4,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Động cơ tiêu chuẩn Beide 1TL0001, 1LE0001/1LE0003 & GB 18613",
+          "url": "https://www.wedrivepower.com/vi/products/beide-1tl0001-ie2-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Động cơ Siemens-Beide 1TL0003 IE3, 1TL0004 IE4 & động cơ xuất khẩu 50Hz/60Hz",
+          "url": "https://www.wedrivepower.com/vi/products/beide-1tl0003-ie3-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Động cơ biến tần VFD Beide YVF2",
+          "url": "https://www.wedrivepower.com/vi/products/beide-yvf2-vfd-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Động cơ phòng nổ Beide",
+          "url": "https://www.wedrivepower.com/vi/products/beide-explosion-proof-motors/"
         }
       ]
     }
-    </script>
+  ]
+}
+</script>
 
     <style>
         #main .datacard-wrapper { font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 1440px; margin: 0 auto; padding: 10px 20px; }
