@@ -50,26 +50,116 @@
     </script>
 
     <!-- Schema.org B2B Collection & Organization Structured Data (Zero Ecommerce/Price Tags) -->
-    <script type="application/ld+json">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org/",
-      "@graph": [
+      "@type": "Organization",
+      "@id": "https://www.wedrivepower.com/#organization",
+      "name": "WE DRIVE HONGKONG LIMITED",
+      "alternateName": "WeDrivePower",
+      "url": "https://www.wedrivepower.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.wedrivepower.com/images/logo.png"
+      },
+      "description": "مورد B2B عالمي لمحركات سيمنز (Siemens) ومحركات Beide والمحركات عالية الكفاءة من الصين لأنظمة نقل القدرة الصناعية.",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+86-155-0280-4645",
+        "email": "james@wedrivepower.com",
+        "contactType": "sales"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.wedrivepower.com/#website",
+      "url": "https://www.wedrivepower.com/",
+      "name": "WeDrivePower",
+      "publisher": {
+        "@id": "https://www.wedrivepower.com/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.wedrivepower.com/ar/products/beide-motors-products/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "CollectionPage",
-          "name": "كتالوج المحركات الكهربائية الصناعية من سيمنز وبايده (Siemens & Beide)",
-          "description": "استكشف الكتالوج الكامل لمحركات بايده (Beide) — العلامة الفرعية لشركة سيمنز، بما في ذلك المحركات التصديرية عالية الكفاءة IE3/IE4 (1TL0003, 1TL0004)، ومحركات OEM القياسية في الصين (1TL0001, 1LE0)، ومحركات الإنفرتر VFD (YVF2)، والمحركات المقاومة للانفجار.",
-          "url": "https://www.wedrivepower.com/ar/products/beide-motors-products/"
+          "@type": "ListItem",
+          "position": 1,
+          "name": "الرئيسية",
+          "item": "https://www.wedrivepower.com/ar/"
         },
         {
-          "@type": "Organization",
-          "name": "WE DRIVE HONGKONG LIMITED",
-          "url": "https://www.wedrivepower.com/ar/",
-          "logo": "https://www.wedrivepower.com/images/logo.png",
-          "description": "مورد B2B عالمي siemens motor supplier و beide motor supplier و china high efficiency motor supplier لأنظمة نقل الطاقة الصناعية."
+          "@type": "ListItem",
+          "position": 2,
+          "name": "المنتجات",
+          "item": "https://www.wedrivepower.com/ar/products/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "محركات Siemens & Beide",
+          "item": "https://www.wedrivepower.com/ar/products/beide-motors-products/"
+        }
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.wedrivepower.com/ar/products/beide-motors-products/#collectionpage",
+      "url": "https://www.wedrivepower.com/ar/products/beide-motors-products/",
+      "name": "كتالوج المحركات الكهربائية الصناعية من Siemens & Beide",
+      "description": "استكشف الكتالوج الكامل للمحركات الكهربائية من Beide، العلامة التجارية الفرعية لشركة سيمنز (Siemens)، بما في ذلك محركات التصدير IE3/IE4 (1TL0003 و1TL0004)، والمحركات القياسية الصينية بنظام OEM (1TL0001 و1LE0)، ومحركات التردد المتغير (VFD) من سلسلة YVF2، والمحركات المقاومة للانفجار.",
+      "inLanguage": "ar",
+      "isPartOf": {
+        "@id": "https://www.wedrivepower.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.wedrivepower.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://www.wedrivepower.com/ar/products/beide-motors-products/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.wedrivepower.com/ar/products/beide-motors-products/#itemlist"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://www.wedrivepower.com/ar/products/beide-motors-products/#itemlist",
+      "name": "سلاسل محركات Siemens-Beide",
+      "numberOfItems": 4,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "محركات Beide القياسية 1TL0001 و1LE0001/1LE0003 وGB 18613",
+          "url": "https://www.wedrivepower.com/ar/products/beide-1tl0001-ie2-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "محركات Siemens-Beide 1TL0003 IE3 و1TL0004 IE4 ومحركات التصدير 50Hz/60Hz",
+          "url": "https://www.wedrivepower.com/ar/products/beide-1tl0003-ie3-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "محركات التردد المتغير Beide YVF2 (VFD)",
+          "url": "https://www.wedrivepower.com/ar/products/beide-yvf2-vfd-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "محركات Beide المقاومة للانفجار",
+          "url": "https://www.wedrivepower.com/ar/products/beide-explosion-proof-motors/"
         }
       ]
     }
-    </script>
+  ]
+}
+</script>
 
     <style>
         #main .datacard-wrapper { font-family: Tahoma, Arial, sans-serif; line-height: 1.7; color: #333; max-width: 1440px; margin: 0 auto; padding: 10px 20px; }
