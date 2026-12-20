@@ -50,26 +50,116 @@
     </script>
 
     <!-- Schema.org B2B Collection & Organization Structured Data (Zero Ecommerce/Price Tags) -->
-    <script type="application/ld+json">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org/",
-      "@graph": [
+      "@type": "Organization",
+      "@id": "https://www.wedrivepower.com/#organization",
+      "name": "WE DRIVE HONGKONG LIMITED",
+      "alternateName": "WeDrivePower",
+      "url": "https://www.wedrivepower.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.wedrivepower.com/images/logo.png"
+      },
+      "description": "Globaler B2B-Lieferant für Siemens-Motoren, Beide-Motoren und hocheffiziente Motoren aus China für die industrielle Antriebstechnik.",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+86-155-0280-4645",
+        "email": "james@wedrivepower.com",
+        "contactType": "sales"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.wedrivepower.com/#website",
+      "url": "https://www.wedrivepower.com/",
+      "name": "WeDrivePower",
+      "publisher": {
+        "@id": "https://www.wedrivepower.com/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.wedrivepower.com/de/products/beide-motors-products/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "CollectionPage",
-          "name": "Siemens & Beide Industrielle Elektromotoren Produktkatalog",
-          "description": "Entdecken Sie den vollständigen Produktkatalog der Siemens-Submarke Beide, einschließlich internationaler IE3/IE4-Exportmotoren (1TL0003, 1TL0004), China-OEM-Standardmotoren (1TL0001, 1LE0), VFD-Umrichtermotoren (YVF2) und explosionsgeschützter Motoren.",
-          "url": "https://www.wedrivepower.com/de/products/beide-motors-products/"
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Startseite",
+          "item": "https://www.wedrivepower.com/de/"
         },
         {
-          "@type": "Organization",
-          "name": "WE DRIVE HONGKONG LIMITED",
-          "url": "https://www.wedrivepower.com/de/",
-          "logo": "https://www.wedrivepower.com/images/logo.png",
-          "description": "Globaler B2B siemens motor supplier, beide motor supplier und china high efficiency motor supplier für industrielle Antriebstechnik."
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Produkte",
+          "item": "https://www.wedrivepower.com/de/products/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Siemens & Beide Motoren",
+          "item": "https://www.wedrivepower.com/de/products/beide-motors-products/"
+        }
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.wedrivepower.com/de/products/beide-motors-products/#collectionpage",
+      "url": "https://www.wedrivepower.com/de/products/beide-motors-products/",
+      "name": "Katalog für industrielle Elektromotoren von Siemens & Beide",
+      "description": "Entdecken Sie den vollständigen Katalog der Elektromotoren von Beide, einer Submarke von Siemens: Exportmotoren der Klassen IE3/IE4 (1TL0003, 1TL0004), OEM-Standardmotoren aus China (1TL0001, 1LE0), Frequenzumrichtermotoren (VFD, YVF2) sowie explosionsgeschützte Motoren.",
+      "inLanguage": "de",
+      "isPartOf": {
+        "@id": "https://www.wedrivepower.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.wedrivepower.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://www.wedrivepower.com/de/products/beide-motors-products/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.wedrivepower.com/de/products/beide-motors-products/#itemlist"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://www.wedrivepower.com/de/products/beide-motors-products/#itemlist",
+      "name": "Siemens-Beide Motorenbaureihen",
+      "numberOfItems": 4,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Beide 1TL0001, 1LE0001/1LE0003 & GB 18613 Standardmotoren",
+          "url": "https://www.wedrivepower.com/de/products/beide-1tl0001-ie2-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Siemens-Beide 1TL0003 IE3, 1TL0004 IE4 & 50Hz/60Hz Exportmotoren",
+          "url": "https://www.wedrivepower.com/de/products/beide-1tl0003-ie3-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Beide YVF2 Frequenzumrichtermotoren (VFD)",
+          "url": "https://www.wedrivepower.com/de/products/beide-yvf2-vfd-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Explosionsgeschützte Motoren von Beide",
+          "url": "https://www.wedrivepower.com/de/products/beide-explosion-proof-motors/"
         }
       ]
     }
-    </script>
+  ]
+}
+</script>
 
     <style>
         #main .datacard-wrapper { font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 1440px; margin: 0 auto; padding: 10px 20px; }
