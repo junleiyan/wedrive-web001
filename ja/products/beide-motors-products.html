@@ -50,27 +50,116 @@
     </script>
 
     <!-- Schema.org B2B Collection & Organization Structured Data (Zero Ecommerce/Price Tags) -->
-    <script type="application/ld+json">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org/",
-      "@graph": [
+      "@type": "Organization",
+      "@id": "https://www.wedrivepower.com/#organization",
+      "name": "WE DRIVE HONGKONG LIMITED",
+      "alternateName": "WeDrivePower",
+      "url": "https://www.wedrivepower.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.wedrivepower.com/images/logo.png"
+      },
+      "description": "産業用動力伝達分野向けにSiemensモーター、Beideモーター、および中国製高効率モーターを提供するグローバルB2Bサプライヤー。",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+86-155-0280-4645",
+        "email": "james@wedrivepower.com",
+        "contactType": "sales"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.wedrivepower.com/#website",
+      "url": "https://www.wedrivepower.com/",
+      "name": "WeDrivePower",
+      "publisher": {
+        "@id": "https://www.wedrivepower.com/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.wedrivepower.com/ja/products/beide-motors-products/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "CollectionPage",
-          "name": "Siemens & Beide 産業用電動モーター総合カタログ",
-          "description": "シーメンスのサブブランド Beide 電動モーターの完全カタログ。海外輸出向け高効率 IE3/IE4 モーター (1TL0003, 1TL0004)、中国OEM標準モーター (1TL0001, 1LE0)、VFDインバータモーター (YVF2)、耐圧防爆モーターを掲載。",
-          "url": "https://www.wedrivepower.com/ja/products/beide-motors-products/"
+          "@type": "ListItem",
+          "position": 1,
+          "name": "ホーム",
+          "item": "https://www.wedrivepower.com/ja/"
         },
         {
-          "@type": "Organization",
-          "name": "WE DRIVE HONGKONG LIMITED",
-          "url": "https://www.wedrivepower.com/ja/",
-          "logo": "https://www.wedrivepower.com/images/logo.png",
-          "description": "産業用動力伝達機器のグローバルB2Bサプライヤー。siemens motor supplier、beide motor supplier、china high efficiency motor supplier。"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "製品",
+          "item": "https://www.wedrivepower.com/ja/products/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Siemens & Beide モーター",
+          "item": "https://www.wedrivepower.com/ja/products/beide-motors-products/"
+        }
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.wedrivepower.com/ja/products/beide-motors-products/#collectionpage",
+      "url": "https://www.wedrivepower.com/ja/products/beide-motors-products/",
+      "name": "Siemens & Beide 産業用電動モーターカタログ",
+      "description": "シーメンス（Siemens）のサブブランドであるBeide製電動モーターの総合カタログをご覧いただけます。海外輸出向けIE3/IE4モーター（1TL0003、1TL0004）、中国OEM標準モーター（1TL0001、1LE0）、インバーター（VFD）駆動モーター（YVF2）、防爆モーターを取り揃えています。",
+      "inLanguage": "ja",
+      "isPartOf": {
+        "@id": "https://www.wedrivepower.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.wedrivepower.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://www.wedrivepower.com/ja/products/beide-motors-products/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.wedrivepower.com/ja/products/beide-motors-products/#itemlist"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://www.wedrivepower.com/ja/products/beide-motors-products/#itemlist",
+      "name": "Siemens-Beide モーターシリーズ",
+      "numberOfItems": 4,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Beide 1TL0001、1LE0001/1LE0003 & GB 18613 標準モーター",
+          "url": "https://www.wedrivepower.com/ja/products/beide-1tl0001-ie2-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Siemens-Beide 1TL0003 IE3、1TL0004 IE4 & 50Hz/60Hz 輸出用モーター",
+          "url": "https://www.wedrivepower.com/ja/products/beide-1tl0003-ie3-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Beide YVF2 インバーター（VFD）モーター",
+          "url": "https://www.wedrivepower.com/ja/products/beide-yvf2-vfd-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Beide 防爆モーター",
+          "url": "https://www.wedrivepower.com/ja/products/beide-explosion-proof-motors/"
         }
       ]
     }
-    </script>
-
+  ]
+}
+</script>
     <style>
         #main .datacard-wrapper { font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 1440px; margin: 0 auto; padding: 10px 20px; }
         #main .breadcrumb { font-size: 14px; color: #666; margin-bottom: 20px; }
