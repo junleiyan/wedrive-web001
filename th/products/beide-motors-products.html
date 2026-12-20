@@ -50,26 +50,116 @@
     </script>
 
     <!-- Schema.org B2B Collection & Organization Structured Data (Zero Ecommerce/Price Tags) -->
-    <script type="application/ld+json">
+ <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org/",
-      "@graph": [
+      "@type": "Organization",
+      "@id": "https://www.wedrivepower.com/#organization",
+      "name": "WE DRIVE HONGKONG LIMITED",
+      "alternateName": "WeDrivePower",
+      "url": "https://www.wedrivepower.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.wedrivepower.com/images/logo.png"
+      },
+      "description": "ผู้จัดจำหน่ายระดับ B2B ทั่วโลกสำหรับมอเตอร์ Siemens, มอเตอร์ Beide และมอเตอร์ประสิทธิภาพสูงจากจีนสำหรับงานส่งกำลังในภาคอุตสาหกรรม",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+86-155-0280-4645",
+        "email": "james@wedrivepower.com",
+        "contactType": "sales"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.wedrivepower.com/#website",
+      "url": "https://www.wedrivepower.com/",
+      "name": "WeDrivePower",
+      "publisher": {
+        "@id": "https://www.wedrivepower.com/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.wedrivepower.com/th/products/beide-motors-products/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "CollectionPage",
-          "name": "แคตตาล็อกมอเตอร์ไฟฟ้าอุตสาหกรรม Siemens & Beide",
-          "description": "สำรวจแคตตาล็อกมอเตอร์ไฟฟ้า Beide แบรนด์ย่อยในเครือ Siemens ฉบับสมบูรณ์ รวมถึงรุ่นส่งออกต่างประเทศ IE3/IE4 (1TL0003, 1TL0004), รุ่นมาตรฐาน OEM จีน (1TL0001, 1LE0), มอเตอร์อินเวอร์เตอร์ (YVF2) และมอเตอร์กันระเบิด",
-          "url": "https://www.wedrivepower.com/th/products/beide-motors-products/"
+          "@type": "ListItem",
+          "position": 1,
+          "name": "หน้าแรก",
+          "item": "https://www.wedrivepower.com/th/"
         },
         {
-          "@type": "Organization",
-          "name": "WE DRIVE HONGKONG LIMITED",
-          "url": "https://www.wedrivepower.com/th/",
-          "logo": "https://www.wedrivepower.com/images/logo.png",
-          "description": "ผู้จัดจำหน่าย B2B ระดับโลก Siemens motor supplier, Beide motor supplier และ China high efficiency motor supplier สำหรับระบบส่งกำลังอุตสาหกรรม"
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ผลิตภัณฑ์",
+          "item": "https://www.wedrivepower.com/th/products/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "มอเตอร์ Siemens & Beide",
+          "item": "https://www.wedrivepower.com/th/products/beide-motors-products/"
+        }
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.wedrivepower.com/th/products/beide-motors-products/#collectionpage",
+      "url": "https://www.wedrivepower.com/th/products/beide-motors-products/",
+      "name": "แคตตาล็อกมอเตอร์ไฟฟ้าอุตสาหกรรม Siemens & Beide",
+      "description": "สำรวจแคตตาล็อกฉบับสมบูรณ์ของมอเตอร์ไฟฟ้า Beide แบรนด์ย่อยของ Siemens รวมถึงมอเตอร์ส่งออก IE3/IE4 (1TL0003, 1TL0004), มอเตอร์มาตรฐาน OEM ของจีน (1TL0001, 1LE0), มอเตอร์อินเวอร์เตอร์ VFD (YVF2) และมอเตอร์กันระเบิด",
+      "inLanguage": "th",
+      "isPartOf": {
+        "@id": "https://www.wedrivepower.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.wedrivepower.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://www.wedrivepower.com/th/products/beide-motors-products/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.wedrivepower.com/th/products/beide-motors-products/#itemlist"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://www.wedrivepower.com/th/products/beide-motors-products/#itemlist",
+      "name": "ซีรีส์มอเตอร์ Siemens-Beide",
+      "numberOfItems": 4,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "มอเตอร์มาตรฐาน Beide 1TL0001, 1LE0001/1LE0003 & GB 18613",
+          "url": "https://www.wedrivepower.com/th/products/beide-1tl0001-ie2-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "มอเตอร์ Siemens-Beide 1TL0003 IE3, 1TL0004 IE4 & มอเตอร์ส่งออก 50Hz/60Hz",
+          "url": "https://www.wedrivepower.com/th/products/beide-1tl0003-ie3-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "มอเตอร์อินเวอร์เตอร์ VFD รุ่น Beide YVF2",
+          "url": "https://www.wedrivepower.com/th/products/beide-yvf2-vfd-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "มอเตอร์กันระเบิด Beide",
+          "url": "https://www.wedrivepower.com/th/products/beide-explosion-proof-motors/"
         }
       ]
     }
-    </script>
+  ]
+}
+</script>
 
     <style>
         #main .datacard-wrapper { font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 1440px; margin: 0 auto; padding: 10px 20px; }
