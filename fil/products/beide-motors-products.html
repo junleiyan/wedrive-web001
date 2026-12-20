@@ -50,26 +50,116 @@
     </script>
 
     <!-- Schema.org B2B Collection & Organization Structured Data (Zero Ecommerce/Price Tags) -->
-    <script type="application/ld+json">
+   <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org/",
-      "@graph": [
+      "@type": "Organization",
+      "@id": "https://www.wedrivepower.com/#organization",
+      "name": "WE DRIVE HONGKONG LIMITED",
+      "alternateName": "WeDrivePower",
+      "url": "https://www.wedrivepower.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.wedrivepower.com/images/logo.png"
+      },
+      "description": "Pandaigdigang B2B supplier ng mga motor na Siemens, motor na Beide, at mga high-efficiency motor mula sa China para sa industrial power transmission.",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+86-155-0280-4645",
+        "email": "james@wedrivepower.com",
+        "contactType": "sales"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.wedrivepower.com/#website",
+      "url": "https://www.wedrivepower.com/",
+      "name": "WeDrivePower",
+      "publisher": {
+        "@id": "https://www.wedrivepower.com/#organization"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.wedrivepower.com/fil/products/beide-motors-products/#breadcrumb",
+      "itemListElement": [
         {
-          "@type": "CollectionPage",
-          "name": "Katalogo ng mga Pang-industriyang Electric Motor na Siemens & Beide",
-          "description": "Tuklasin ang kumpletong katalogo ng mga electric motor ng sub-brand ng Siemens na Beide, kabilang ang mga motor pang-export sa ibayong-dagat na IE3/IE4 (1TL0003, 1TL0004), karaniwang seryeng OEM sa China (1TL0001, 1LE0), mga motor para sa inverter VFD (YVF2), at mga explosion-proof motor.",
-          "url": "https://www.wedrivepower.com/fil/products/beide-motors-products/"
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.wedrivepower.com/fil/"
         },
         {
-          "@type": "Organization",
-          "name": "WE DRIVE HONGKONG LIMITED",
-          "url": "https://www.wedrivepower.com/fil/",
-          "logo": "https://www.wedrivepower.com/images/logo.png",
-          "description": "Global na B2B siemens motor supplier, beide motor supplier, at china high efficiency motor supplier para sa industrial power transmission."
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Mga Produkto",
+          "item": "https://www.wedrivepower.com/fil/products/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Mga Motor na Siemens & Beide",
+          "item": "https://www.wedrivepower.com/fil/products/beide-motors-products/"
+        }
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.wedrivepower.com/fil/products/beide-motors-products/#collectionpage",
+      "url": "https://www.wedrivepower.com/fil/products/beide-motors-products/",
+      "name": "Katalogo ng mga Industrial Electric Motor na Siemens & Beide",
+      "description": "Tuklasin ang kumpletong katalogo ng mga electric motor mula sa Beide, isang sub-brand ng Siemens, kabilang ang mga overseas export motor na IE3/IE4 (1TL0003, 1TL0004), mga standard OEM motor mula sa China (1TL0001, 1LE0), mga VFD inverter motor (YVF2), at mga explosion-proof motor.",
+      "inLanguage": "fil",
+      "isPartOf": {
+        "@id": "https://www.wedrivepower.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.wedrivepower.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://www.wedrivepower.com/fil/products/beide-motors-products/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.wedrivepower.com/fil/products/beide-motors-products/#itemlist"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://www.wedrivepower.com/fil/products/beide-motors-products/#itemlist",
+      "name": "Mga Serye ng Motor na Siemens-Beide",
+      "numberOfItems": 4,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Mga Standard Motor na Beide 1TL0001, 1LE0001/1LE0003 & GB 18613",
+          "url": "https://www.wedrivepower.com/fil/products/beide-1tl0001-ie2-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Siemens-Beide 1TL0003 IE3, 1TL0004 IE4 & Mga Export Motor na 50Hz/60Hz",
+          "url": "https://www.wedrivepower.com/fil/products/beide-1tl0003-ie3-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Mga VFD Inverter Motor na Beide YVF2",
+          "url": "https://www.wedrivepower.com/fil/products/beide-yvf2-vfd-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Mga Explosion-Proof Motor na Beide",
+          "url": "https://www.wedrivepower.com/fil/products/beide-explosion-proof-motors/"
         }
       ]
     }
-    </script>
+  ]
+}
+</script>
 
     <style>
         #main .datacard-wrapper { font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 1440px; margin: 0 auto; padding: 10px 20px; }
