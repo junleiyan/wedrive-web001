@@ -50,26 +50,117 @@
     </script>
 
     <!-- Schema.org B2B Collection & Organization Structured Data -->
-    <script type="application/ld+json">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org/",
-      "@graph": [
+      "@type": "Organization",
+      "@id": "https://www.wedrivepower.com/#organization",
+      "name": "WeDrivePower",
+      "legalName": "WE DRIVE HONGKONG LIMITED",
+      "url": "https://www.wedrivepower.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://www.wedrivepower.com/#logo",
+        "url": "https://www.wedrivepower.com/images/logo.png",
+        "contentUrl": "https://www.wedrivepower.com/images/logo.png",
+        "caption": "WeDrivePower"
+      },
+      "description": "Nhà cung cấp động cơ điện công nghiệp toàn cầu và đơn vị phân phối giải pháp kỹ thuật, chuyên về động cơ điện chuẩn NEMA và IEC của Marathon (Regal Rexnord) cùng các giải pháp truyền động điện."
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.wedrivepower.com/vi/products/marathon-motors-products/#webpage",
+      "url": "https://www.wedrivepower.com/vi/products/marathon-motors-products/",
+      "name": "Danh mục sản phẩm động cơ điện công nghiệp Marathon",
+      "description": "Danh mục đầy đủ các dòng động cơ điện công nghiệp Marathon (Regal Rexnord), bao gồm động cơ tiêu chuẩn Bắc Mỹ NEMA Premium (XRI, Globetrotter, IEEE 841), động cơ biến tần VFD Inverter Duty (Black Max, Blue Max, MicroMax), động cơ phòng nổ đạt chuẩn UL/CSA, động cơ chịu rửa trôi (Washdown) và động cơ tiêu chuẩn IEC hệ mét.",
+      "inLanguage": "vi",
+      "publisher": {
+        "@id": "https://www.wedrivepower.com/#organization"
+      },
+      "about": [
         {
-          "@type": "CollectionPage",
-          "name": "Danh Mục Sản Phẩm Động Cơ Điện Công Nghiệp Marathon",
-          "description": "Danh mục đầy đủ động cơ điện công nghiệp Marathon (Regal Rexnord) bao phủ tiêu chuẩn NEMA Premium Bắc Mỹ (XRI, Globetrotter, IEEE 841), động cơ biến tần VFD Inverter Duty (Black Max, Blue Max, MicroMax), động cơ phòng nổ chuẩn UL/CSA, chống rửa trôi (washdown) và động cơ hệ mét IEC.",
-          "url": "https://www.wedrivepower.com/vi/products/marathon-motors-products/"
+          "@type": "Brand",
+          "name": "Marathon"
         },
         {
           "@type": "Organization",
-          "name": "WE DRIVE HONGKONG LIMITED",
-          "url": "https://www.wedrivepower.com/vi/",
-          "logo": "https://www.wedrivepower.com/images/logo.png",
-          "description": "Nhà cung cấp động cơ điện công nghiệp toàn cầu và đại lý phân phối kỹ thuật chuyên về động cơ điện Marathon (Regal Rexnord) chuẩn NEMA, IEC và các giải pháp truyền động công nghiệp."
+          "name": "Regal Rexnord"
+        }
+      ],
+      "breadcrumb": {
+        "@id": "https://www.wedrivepower.com/vi/products/marathon-motors-products/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.wedrivepower.com/vi/products/marathon-motors-products/#itemlist"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://www.wedrivepower.com/vi/products/marathon-motors-products/#itemlist",
+      "name": "Các dòng động cơ điện công nghiệp Marathon",
+      "numberOfItems": 5,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Động cơ Marathon NEMA Premium (XRI, Globetrotter, IEEE 841)",
+          "url": "https://www.wedrivepower.com/vi/products/marathon-nema-premium-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Động cơ biến tần Marathon VFD Inverter Duty (Black Max, Blue Max, MicroMax)",
+          "url": "https://www.wedrivepower.com/vi/products/marathon-inverter-duty-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Động cơ phòng nổ Marathon UL/CSA",
+          "url": "https://www.wedrivepower.com/vi/products/marathon-explosion-proof-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Động cơ chịu rửa trôi Marathon (Washdown)",
+          "url": "https://www.wedrivepower.com/vi/products/marathon-washdown-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Động cơ tiêu chuẩn IEC hệ mét Marathon",
+          "url": "https://www.wedrivepower.com/vi/products/marathon-iec-metric-motors/"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.wedrivepower.com/vi/products/marathon-motors-products/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Trang chủ",
+          "item": "https://www.wedrivepower.com/vi/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sản phẩm",
+          "item": "https://www.wedrivepower.com/vi/products/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Danh mục sản phẩm động cơ điện công nghiệp Marathon",
+          "item": "https://www.wedrivepower.com/vi/products/marathon-motors-products/"
         }
       ]
     }
-    </script>
+  ]
+}
+</script>
 
     <style>
         #main .datacard-wrapper { font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 1440px; margin: 0 auto; padding: 10px 20px; }
