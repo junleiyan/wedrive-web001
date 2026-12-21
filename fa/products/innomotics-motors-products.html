@@ -60,26 +60,42 @@
     </script>
 
     <!-- Schema.org B2B Collection & Organization Structured Data (Zero Ecommerce/Price Tags) -->
-    <script type="application/ld+json">
+ <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org/",
-      "@graph": [
+      "@type": "Organization",
+      "@id": "https://www.wedrivepower.com/#organization",
+      "name": "WeDrivePower",
+      "legalName": "WE DRIVE HONGKONG LIMITED",
+      "url": "https://www.wedrivepower.com/",
+      "logo": "https://www.wedrivepower.com/images/logo.png",
+      "description": "توزیع‌کننده مهندسی و تأمین‌کننده جهانی الکتروموتورهای صنعتی و سیستم‌های انتقال قدرت با عملکرد بالا."
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.wedrivepower.com/fa/products/innomotics-motors-products/#webpage",
+      "url": "https://www.wedrivepower.com/fa/products/innomotics-motors-products/",
+      "name": "کاتالوگ الکتروموتورهای صنعتی Siemens & Innomotics",
+      "description": "کاتالوگ کامل الکتروموتورهای Siemens و Innomotics، شامل سری‌های SIMOTICS GP/SD 1LE0, 1LE1, 1LE5، سروموتورهای SIMOTICS S (1FK7/1FT7) و الکتروموتورهای ضدانفجار را بررسی کنید.",
+      "publisher": {
+        "@id": "https://www.wedrivepower.com/#organization"
+      },
+      "about": [
         {
-          "@type": "CollectionPage",
-          "name": "کاتالوگ الکتروموتورهای صنعتی زیمنس و اینوموتیکس",
-          "description": "بررسی کاتالوگ کامل الکتروموتورهای زیمنس و اینوموتیکس شامل SIMOTICS GP/SD 1LE0, 1LE1, 1LE5، سرووموتورهای SIMOTICS S (1FK7/1FT7) و موتورهای ضد انفجار.",
-          "url": "https://www.wedrivepower.com/fa/products/innomotics-motors-products/"
+          "@type": "Brand",
+          "name": "Siemens"
         },
         {
-          "@type": "Organization",
-          "name": "WE DRIVE HONGKONG LIMITED",
-          "url": "https://www.wedrivepower.com/",
-          "logo": "https://www.wedrivepower.com/images/logo.png",
-          "description": "تامین‌کننده بین‌المللی B2B الکتروموتورهای صنعتی، درایوهای ولتاژ پایین، سیستم‌های سروو و قطعات انتقال قدرت مکانیکی."
+          "@type": "Brand",
+          "name": "Innomotics"
         }
       ]
     }
-    </script>
+  ]
+}
+</script>
 
     <style>
         #main .datacard-wrapper { font-family: Arial, sans-serif; line-height: 1.8; color: #333; max-width: 1440px; margin: 0 auto; padding: 10px 20px; text-align: right; }
