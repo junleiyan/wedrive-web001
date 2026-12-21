@@ -50,27 +50,117 @@
     </script>
 
     <!-- Schema.org B2B Collection & Organization Structured Data -->
-    <script type="application/ld+json">
+   <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org/",
-      "@graph": [
+      "@type": "Organization",
+      "@id": "https://www.wedrivepower.com/#organization",
+      "name": "WeDrivePower",
+      "legalName": "WE DRIVE HONGKONG LIMITED",
+      "url": "https://www.wedrivepower.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://www.wedrivepower.com/#logo",
+        "url": "https://www.wedrivepower.com/images/logo.png",
+        "contentUrl": "https://www.wedrivepower.com/images/logo.png",
+        "caption": "WeDrivePower"
+      },
+      "description": "مورد عالمي للمحركات الكهربائية الصناعية وموزع للحلول الهندسية، متخصص في المحركات الكهربائية من Marathon (التابعة لشركة Regal Rexnord) وفق معايير NEMA و IEC وحلول نقل القدرة."
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.wedrivepower.com/ar/products/marathon-motors-products/#webpage",
+      "url": "https://www.wedrivepower.com/ar/products/marathon-motors-products/",
+      "name": "كتالوج منتجات المحركات الكهربائية الصناعية من Marathon",
+      "description": "كتالوج شامل للمحركات الكهربائية الصناعية من Marathon (Regal Rexnord)، يغطي معيار أمريكا الشمالية NEMA Premium (XRI, Globetrotter, IEEE 841)، ومحركات الإنفرتر VFD Inverter Duty (Black Max, Blue Max, MicroMax)، والمحركات المقاومة للانفجار المعتمدة من UL/CSA، والمحركات القابلة للغسل (Washdown)، والمحركات القياسية المترية وفق معيار IEC.",
+      "inLanguage": "ar",
+      "publisher": {
+        "@id": "https://www.wedrivepower.com/#organization"
+      },
+      "about": [
         {
-          "@type": "CollectionPage",
-          "name": "كتالوج منتجات المحركات الكهربائية الصناعية من Marathon",
-          "description": "الكتالوج الكامل للمحركات الكهربائية الصناعية من Marathon (Regal Rexnord) الذي يغطي معيار NEMA Premium الأمريكي الشمالي (XRI وGlobetrotter وIEEE 841)، ومحركات مغيرات السرعة VFD Inverter Duty (Black Max وBlue Max وMicroMax)، والمحركات المقاومة للانفجار المعتمدة من UL/CSA، والمقاومة للغسيل (Washdown)، والمعايير المترية IEC.",
-          "url": "https://www.wedrivepower.com/ar/products/marathon-motors-products/"
+          "@type": "Brand",
+          "name": "Marathon"
         },
         {
           "@type": "Organization",
-          "name": "WE DRIVE HONGKONG LIMITED",
-          "url": "https://www.wedrivepower.com/ar/",
-          "logo": "https://www.wedrivepower.com/images/logo.png",
-          "description": "مورد عالمي للمحركات الكهربائية الصناعية وموزع هندسي متخصص في المحركات الكهربائية من Marathon (Regal Rexnord) بمعايير NEMA وIEC وحلول نقل القدرة."
+          "name": "Regal Rexnord"
+        }
+      ],
+      "breadcrumb": {
+        "@id": "https://www.wedrivepower.com/ar/products/marathon-motors-products/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.wedrivepower.com/ar/products/marathon-motors-products/#itemlist"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://www.wedrivepower.com/ar/products/marathon-motors-products/#itemlist",
+      "name": "سلاسل المحركات الكهربائية الصناعية من Marathon",
+      "numberOfItems": 5,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "محركات Marathon NEMA Premium (XRI, Globetrotter, IEEE 841)",
+          "url": "https://www.wedrivepower.com/ar/products/marathon-nema-premium-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "محركات الإنفرتر Marathon VFD Inverter Duty (Black Max, Blue Max, MicroMax)",
+          "url": "https://www.wedrivepower.com/ar/products/marathon-inverter-duty-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "محركات مقاومة للانفجار Marathon UL/CSA",
+          "url": "https://www.wedrivepower.com/ar/products/marathon-explosion-proof-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "محركات قابلة للغسل Marathon (Washdown)",
+          "url": "https://www.wedrivepower.com/ar/products/marathon-washdown-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "محركات Marathon القياسية المترية وفق معيار IEC",
+          "url": "https://www.wedrivepower.com/ar/products/marathon-iec-metric-motors/"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.wedrivepower.com/ar/products/marathon-motors-products/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "الرئيسية",
+          "item": "https://www.wedrivepower.com/ar/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "المنتجات",
+          "item": "https://www.wedrivepower.com/ar/products/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "كتالوج منتجات المحركات الكهربائية الصناعية من Marathon",
+          "item": "https://www.wedrivepower.com/ar/products/marathon-motors-products/"
         }
       ]
     }
-    </script>
-
+  ]
+}
+</script>
     <style>
         #main .datacard-wrapper { font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 1440px; margin: 0 auto; padding: 10px 20px; }
         #main .breadcrumb { font-size: 14px; color: #666; margin-bottom: 20px; }
