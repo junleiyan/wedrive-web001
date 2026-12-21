@@ -50,26 +50,42 @@
     </script>
 
     <!-- Schema.org B2B Collection & Organization Structured Data (Zero Ecommerce/Price Tags) -->
-    <script type="application/ld+json">
+   <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org/",
-      "@graph": [
+      "@type": "Organization",
+      "@id": "https://www.wedrivepower.com/#organization",
+      "name": "WeDrivePower",
+      "legalName": "WE DRIVE HONGKONG LIMITED",
+      "url": "https://www.wedrivepower.com/",
+      "logo": "https://www.wedrivepower.com/images/logo.png",
+      "description": "Nhà phân phối kỹ thuật và nhà cung cấp toàn cầu động cơ điện công nghiệp cùng hệ thống truyền động hiệu suất cao."
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.wedrivepower.com/vi/products/innomotics-motors-products/#webpage",
+      "url": "https://www.wedrivepower.com/vi/products/innomotics-motors-products/",
+      "name": "Danh mục động cơ điện công nghiệp Siemens & Innomotics",
+      "description": "Khám phá danh mục đầy đủ động cơ điện Siemens và Innomotics, bao gồm các dòng SIMOTICS GP/SD 1LE0, 1LE1, 1LE5, động cơ servo SIMOTICS S (1FK7/1FT7) và động cơ phòng nổ.",
+      "publisher": {
+        "@id": "https://www.wedrivepower.com/#organization"
+      },
+      "about": [
         {
-          "@type": "CollectionPage",
-          "name": "Danh Mục Động Cơ Điện Công Nghiệp Siemens & Innomotics",
-          "description": "Khám phá danh mục toàn diện của động cơ điện Siemens và Innomotics, bao gồm SIMOTICS GP/SD 1LE0, 1LE1, 1LE5, động cơ servo SIMOTICS S (1FK7/1FT7), và động cơ phòng nổ.",
-          "url": "https://www.wedrivepower.com/vi/products/innomotics-motors-products/"
+          "@type": "Brand",
+          "name": "Siemens"
         },
         {
-          "@type": "Organization",
-          "name": "WE DRIVE HONGKONG LIMITED",
-          "url": "https://www.wedrivepower.com/",
-          "logo": "https://www.wedrivepower.com/images/logo.png",
-          "description": "Nhà cung cấp B2B toàn cầu về động cơ điện công nghiệp, biến tần hạ thế, hệ thống servo và các bộ phận truyền động cơ khí."
+          "@type": "Brand",
+          "name": "Innomotics"
         }
       ]
     }
-    </script>
+  ]
+}
+</script>
 
     <style>
         #main .datacard-wrapper { font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 1440px; margin: 0 auto; padding: 10px 20px; }
