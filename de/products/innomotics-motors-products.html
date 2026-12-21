@@ -60,26 +60,42 @@
     </script>
 
     <!-- Schema.org B2B Collection & Organization Structured Data (Zero Ecommerce/Price Tags) -->
-    <script type="application/ld+json">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org/",
-      "@graph": [
+      "@type": "Organization",
+      "@id": "https://www.wedrivepower.com/#organization",
+      "name": "WeDrivePower",
+      "legalName": "WE DRIVE HONGKONG LIMITED",
+      "url": "https://www.wedrivepower.com/",
+      "logo": "https://www.wedrivepower.com/images/logo.png",
+      "description": "Globaler Engineering-Distributor und Lieferant von industriellen Elektromotoren sowie leistungsstarken Kraftübertragungssystemen."
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.wedrivepower.com/de/products/innomotics-motors-products/#webpage",
+      "url": "https://www.wedrivepower.com/de/products/innomotics-motors-products/",
+      "name": "Katalog für industrielle Elektromotoren von Siemens & Innomotics",
+      "description": "Entdecken Sie den vollständigen Katalog der Elektromotoren von Siemens und Innomotics, einschließlich der Baureihen SIMOTICS GP/SD 1LE0, 1LE1, 1LE5, der SIMOTICS S Servomotoren (1FK7/1FT7) sowie explosionsgeschützter Motoren.",
+      "publisher": {
+        "@id": "https://www.wedrivepower.com/#organization"
+      },
+      "about": [
         {
-          "@type": "CollectionPage",
-          "name": "Siemens & Innomotics Katalog für industrielle Elektromotoren",
-          "description": "Entdecken Sie das vollständige Lieferprogramm für Elektromotoren von Siemens und Innomotics, einschließlich SIMOTICS GP/SD 1LE0, 1LE1, 1LE5, SIMOTICS S Servomotoren (1FK7/1FT7) und explosionsgeschützten Motoren.",
-          "url": "https://www.wedrivepower.com/de/products/innomotics-motors-products/"
+          "@type": "Brand",
+          "name": "Siemens"
         },
         {
-          "@type": "Organization",
-          "name": "WE DRIVE HONGKONG LIMITED",
-          "url": "https://www.wedrivepower.com/",
-          "logo": "https://www.wedrivepower.com/images/logo.png",
-          "description": "Globaler B2B-Lieferant für industrielle Elektromotoren, Niederspannungsantriebe, Servosysteme und mechanische Antriebskomponenten."
+          "@type": "Brand",
+          "name": "Innomotics"
         }
       ]
     }
-    </script>
+  ]
+}
+</script>
 
     <style>
         #main .datacard-wrapper { font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 1440px; margin: 0 auto; padding: 10px 20px; }
