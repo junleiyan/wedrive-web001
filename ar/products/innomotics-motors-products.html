@@ -60,26 +60,42 @@
     </script>
 
     <!-- Schema.org B2B Collection & Organization Structured Data (Zero Ecommerce/Price Tags) -->
-    <script type="application/ld+json">
+   <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org/",
-      "@graph": [
+      "@type": "Organization",
+      "@id": "https://www.wedrivepower.com/#organization",
+      "name": "WeDrivePower",
+      "legalName": "WE DRIVE HONGKONG LIMITED",
+      "url": "https://www.wedrivepower.com/",
+      "logo": "https://www.wedrivepower.com/images/logo.png",
+      "description": "موزع هندسي ومورد عالمي للمحركات الكهربائية الصناعية وأنظمة نقل الطاقة عالية الأداء."
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.wedrivepower.com/ar/products/innomotics-motors-products/#webpage",
+      "url": "https://www.wedrivepower.com/ar/products/innomotics-motors-products/",
+      "name": "كتالوج المحركات الكهربائية الصناعية Siemens & Innomotics",
+      "description": "استكشف الكتالوج الكامل للمحركات الكهربائية من Siemens وInnomotics، بما في ذلك سلاسل SIMOTICS GP/SD 1LE0, 1LE1, 1LE5، ومحركات السيرفو SIMOTICS S (1FK7/1FT7)، والمحركات المقاومة للانفجار.",
+      "publisher": {
+        "@id": "https://www.wedrivepower.com/#organization"
+      },
+      "about": [
         {
-          "@type": "CollectionPage",
-          "name": "كتالوج المحركات الكهربائية الصناعية من سيمنز وإينوموتكس",
-          "description": "استكشف الكتالوج الكامل لمحركات سيمنز وإينوموتكس الكهربائية، بما في ذلك SIMOTICS GP/SD 1LE0, 1LE1, 1LE5، محركات السيرفو SIMOTICS S (1FK7/1FT7)، والمحركات المضادة للانفجار.",
-          "url": "https://www.wedrivepower.com/ar/products/innomotics-motors-products/"
+          "@type": "Brand",
+          "name": "Siemens"
         },
         {
-          "@type": "Organization",
-          "name": "WE DRIVE HONGKONG LIMITED",
-          "url": "https://www.wedrivepower.com/",
-          "logo": "https://www.wedrivepower.com/images/logo.png",
-          "description": "مورد عالمي موثوق لمحركات الكهرباء الصناعية، درايفات الجهد المنخفض، أنظمة السيرفو، ومكونات نقل القدرة الميكانيكية."
+          "@type": "Brand",
+          "name": "Innomotics"
         }
       ]
     }
-    </script>
+  ]
+}
+</script>
 
     <style>
         #main .datacard-wrapper { font-family: Arial, sans-serif; line-height: 1.8; color: #333; max-width: 1440px; margin: 0 auto; padding: 10px 20px; text-align: right; }
