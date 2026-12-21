@@ -60,26 +60,42 @@
     </script>
 
     <!-- Schema.org B2B Collection & Organization Structured Data (Zero Ecommerce/Price Tags) -->
-    <script type="application/ld+json">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org/",
-      "@graph": [
+      "@type": "Organization",
+      "@id": "https://www.wedrivepower.com/#organization",
+      "name": "WeDrivePower",
+      "legalName": "WE DRIVE HONGKONG LIMITED",
+      "url": "https://www.wedrivepower.com/",
+      "logo": "https://www.wedrivepower.com/images/logo.png",
+      "description": "Distribuidor global de engenharia e fornecedor de motores elétricos industriais e sistemas de transmissão de potência de alto desempenho."
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.wedrivepower.com/pt/products/innomotics-motors-products/#webpage",
+      "url": "https://www.wedrivepower.com/pt/products/innomotics-motors-products/",
+      "name": "Catálogo de motores elétricos industriais Siemens & Innomotics",
+      "description": "Explore o catálogo completo de motores elétricos Siemens e Innomotics, incluindo as séries SIMOTICS GP/SD 1LE0, 1LE1, 1LE5, servomotores SIMOTICS S (1FK7/1FT7) e motores à prova de explosão.",
+      "publisher": {
+        "@id": "https://www.wedrivepower.com/#organization"
+      },
+      "about": [
         {
-          "@type": "CollectionPage",
-          "name": "Catálogo de Motores Elétricos Industriais Siemens & Innomotics",
-          "description": "Explore o catálogo completo de motores elétricos Siemens e Innomotics, incluindo SIMOTICS GP/SD 1LE0, 1LE1, 1LE5, servomotores SIMOTICS S (1FK7/1FT7) e motores à prova de explosão.",
-          "url": "https://www.wedrivepower.com/pt/products/innomotics-motors-products/"
+          "@type": "Brand",
+          "name": "Siemens"
         },
         {
-          "@type": "Organization",
-          "name": "WE DRIVE HONGKONG LIMITED",
-          "url": "https://www.wedrivepower.com/",
-          "logo": "https://www.wedrivepower.com/images/logo.png",
-          "description": "Fornecedor global B2B de motores elétricos industriais, acionamentos de baixa tensão, sistemas servo e componentes de transmissão mecânica."
+          "@type": "Brand",
+          "name": "Innomotics"
         }
       ]
     }
-    </script>
+  ]
+}
+</script>
 
     <style>
         #main .datacard-wrapper { font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 1440px; margin: 0 auto; padding: 10px 20px; }
