@@ -60,26 +60,42 @@
     </script>
 
     <!-- Schema.org B2B Collection & Organization Structured Data (Zero Ecommerce/Price Tags) -->
-    <script type="application/ld+json">
+ <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org/",
-      "@graph": [
+      "@type": "Organization",
+      "@id": "https://www.wedrivepower.com/#organization",
+      "name": "WeDrivePower",
+      "legalName": "WE DRIVE HONGKONG LIMITED",
+      "url": "https://www.wedrivepower.com/",
+      "logo": "https://www.wedrivepower.com/images/logo.png",
+      "description": "産業用電動モーターと高性能動力伝達システムのグローバルエンジニアリングディストリビューター兼サプライヤー。"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.wedrivepower.com/ja/products/innomotics-motors-products/#webpage",
+      "url": "https://www.wedrivepower.com/ja/products/innomotics-motors-products/",
+      "name": "Siemens & Innomotics 産業用電動モーターカタログ",
+      "description": "SIMOTICS GP/SD 1LE0、1LE1、1LE5、SIMOTICS S サーボモーター（1FK7/1FT7）、防爆モーターを含む、Siemens および Innomotics 製電動モーターの総合カタログをご覧いただけます。",
+      "publisher": {
+        "@id": "https://www.wedrivepower.com/#organization"
+      },
+      "about": [
         {
-          "@type": "CollectionPage",
-          "name": "シーメンス＆イノモティクス 産業用電動機総合カタログ",
-          "description": "SIMOTICS GP/SD 1LE0、1LE1、1LE5、SIMOTICS S サーボモーター（1FK7/1FT7）、防爆形モーターなど、SiemensおよびInnomotics電動機の総合ラインナップ。",
-          "url": "https://www.wedrivepower.com/ja/products/innomotics-motors-products/"
+          "@type": "Brand",
+          "name": "Siemens"
         },
         {
-          "@type": "Organization",
-          "name": "WE DRIVE HONGKONG LIMITED",
-          "url": "https://www.wedrivepower.com/",
-          "logo": "https://www.wedrivepower.com/images/logo.png",
-          "description": "産業用電動機、低圧インバータドライブ、サーボシステム、動力伝達機器のグローバルB2Bサプライヤー。"
+          "@type": "Brand",
+          "name": "Innomotics"
         }
       ]
     }
-    </script>
+  ]
+}
+</script>
 
     <style>
         #main .datacard-wrapper { font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 1440px; margin: 0 auto; padding: 10px 20px; }
