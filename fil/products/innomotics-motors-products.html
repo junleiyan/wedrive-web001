@@ -60,26 +60,42 @@
     </script>
 
     <!-- Schema.org B2B Collection & Organization Structured Data (Zero Ecommerce/Price Tags) -->
-    <script type="application/ld+json">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org/",
-      "@graph": [
+      "@type": "Organization",
+      "@id": "https://www.wedrivepower.com/#organization",
+      "name": "WeDrivePower",
+      "legalName": "WE DRIVE HONGKONG LIMITED",
+      "url": "https://www.wedrivepower.com/",
+      "logo": "https://www.wedrivepower.com/images/logo.png",
+      "description": "Pandaigdigang engineering distributor at supplier ng mga industrial electric motor at high-performance na power transmission system."
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.wedrivepower.com/fil/products/innomotics-motors-products/#webpage",
+      "url": "https://www.wedrivepower.com/fil/products/innomotics-motors-products/",
+      "name": "Katalogo ng mga Industrial Electric Motor ng Siemens & Innomotics",
+      "description": "Tuklasin ang kumpletong katalogo ng mga electric motor ng Siemens at Innomotics, kabilang ang mga seryeng SIMOTICS GP/SD 1LE0, 1LE1, 1LE5, mga servo motor na SIMOTICS S (1FK7/1FT7), at mga explosion-proof motor.",
+      "publisher": {
+        "@id": "https://www.wedrivepower.com/#organization"
+      },
+      "about": [
         {
-          "@type": "CollectionPage",
-          "name": "Katalogo ng mga Pang-industriyang Electric Motor ng Siemens & Innomotics",
-          "description": "Galugarin ang kumpletong katalogo ng mga electric motor ng Siemens at Innomotics, kabilang ang SIMOTICS GP/SD 1LE0, 1LE1, 1LE5, SIMOTICS S servo motors (1FK7/1FT7), at explosion-proof motors.",
-          "url": "https://www.wedrivepower.com/fil/products/innomotics-motors-products/"
+          "@type": "Brand",
+          "name": "Siemens"
         },
         {
-          "@type": "Organization",
-          "name": "WE DRIVE HONGKONG LIMITED",
-          "url": "https://www.wedrivepower.com/",
-          "logo": "https://www.wedrivepower.com/images/logo.png",
-          "description": "Pandaigdigang B2B supplier ng mga pang-industriyang electric motor, low-voltage drives, servo systems, at mga mekanikal na bahagi ng power transmission."
+          "@type": "Brand",
+          "name": "Innomotics"
         }
       ]
     }
-    </script>
+  ]
+}
+</script>
 
     <style>
         #main .datacard-wrapper { font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 1440px; margin: 0 auto; padding: 10px 20px; }
