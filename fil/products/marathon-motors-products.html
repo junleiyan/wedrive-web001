@@ -50,27 +50,117 @@
     </script>
 
     <!-- Schema.org B2B Collection & Organization Structured Data -->
-    <script type="application/ld+json">
+   <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org/",
-      "@graph": [
+      "@type": "Organization",
+      "@id": "https://www.wedrivepower.com/#organization",
+      "name": "WeDrivePower",
+      "legalName": "WE DRIVE HONGKONG LIMITED",
+      "url": "https://www.wedrivepower.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://www.wedrivepower.com/#logo",
+        "url": "https://www.wedrivepower.com/images/logo.png",
+        "contentUrl": "https://www.wedrivepower.com/images/logo.png",
+        "caption": "WeDrivePower"
+      },
+      "description": "Pandaigdigang supplier ng mga industrial electric motor at engineering distributor na dalubhasa sa mga electric motor na Marathon (Regal Rexnord) na sumusunod sa pamantayang NEMA at IEC at sa mga solusyon sa power transmission."
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.wedrivepower.com/fil/products/marathon-motors-products/#webpage",
+      "url": "https://www.wedrivepower.com/fil/products/marathon-motors-products/",
+      "name": "Katalogo ng mga Produktong Industrial Electric Motor na Marathon",
+      "description": "Kumpletong katalogo ng mga industrial electric motor ng Marathon (Regal Rexnord) na sumasaklaw sa pamantayang North American NEMA Premium (XRI, Globetrotter, IEEE 841), mga VFD Inverter Duty motor (Black Max, Blue Max, MicroMax), mga UL/CSA explosion-proof motor, mga washdown motor, at mga pamantayang IEC metric.",
+      "inLanguage": "fil",
+      "publisher": {
+        "@id": "https://www.wedrivepower.com/#organization"
+      },
+      "about": [
         {
-          "@type": "CollectionPage",
-          "name": "Katalogo ng mga Produkto ng Marathon Industrial Electric Motors",
-          "description": "Kumpletong katalogo ng mga pang-industriyang electric motor ng Marathon (Regal Rexnord) na sumasaklaw sa North American NEMA Premium (XRI, Globetrotter, IEEE 841), VFD Inverter Duty (Black Max, Blue Max, MicroMax), UL/CSA Explosion-Proof, Washdown, at IEC metric standards.",
-          "url": "https://www.wedrivepower.com/fil/products/marathon-motors-products/"
+          "@type": "Brand",
+          "name": "Marathon"
         },
         {
           "@type": "Organization",
-          "name": "WE DRIVE HONGKONG LIMITED",
-          "url": "https://www.wedrivepower.com/fil/",
-          "logo": "https://www.wedrivepower.com/images/logo.png",
-          "description": "Pandaigdigang supplier ng pang-industriyang electric motor at engineering distributor na dalubhasa sa Marathon (Regal Rexnord) NEMA at IEC electric motors at mga solusyon sa power transmission."
+          "name": "Regal Rexnord"
+        }
+      ],
+      "breadcrumb": {
+        "@id": "https://www.wedrivepower.com/fil/products/marathon-motors-products/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.wedrivepower.com/fil/products/marathon-motors-products/#itemlist"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://www.wedrivepower.com/fil/products/marathon-motors-products/#itemlist",
+      "name": "Mga Serye ng Industrial Electric Motor ng Marathon",
+      "numberOfItems": 5,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Mga Marathon NEMA Premium Motor (XRI, Globetrotter, IEEE 841)",
+          "url": "https://www.wedrivepower.com/fil/products/marathon-nema-premium-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Mga Marathon VFD Inverter Duty Motor (Black Max, Blue Max, MicroMax)",
+          "url": "https://www.wedrivepower.com/fil/products/marathon-inverter-duty-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Mga Explosion-Proof Motor na Marathon UL/CSA",
+          "url": "https://www.wedrivepower.com/fil/products/marathon-explosion-proof-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Mga Washdown Motor na Marathon",
+          "url": "https://www.wedrivepower.com/fil/products/marathon-washdown-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Mga Marathon IEC Metric Standard Motor",
+          "url": "https://www.wedrivepower.com/fil/products/marathon-iec-metric-motors/"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.wedrivepower.com/fil/products/marathon-motors-products/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Pangunahing Pahina",
+          "item": "https://www.wedrivepower.com/fil/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Mga Produkto",
+          "item": "https://www.wedrivepower.com/fil/products/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Katalogo ng mga Produktong Industrial Electric Motor na Marathon",
+          "item": "https://www.wedrivepower.com/fil/products/marathon-motors-products/"
         }
       ]
     }
-    </script>
-
+  ]
+}
+</script>
     <style>
         #main .datacard-wrapper { font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 1440px; margin: 0 auto; padding: 10px 20px; }
         #main .breadcrumb { font-size: 14px; color: #666; margin-bottom: 20px; }
