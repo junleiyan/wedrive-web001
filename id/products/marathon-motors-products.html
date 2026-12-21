@@ -50,26 +50,117 @@
     </script>
 
     <!-- Schema.org B2B Collection & Organization Structured Data -->
-    <script type="application/ld+json">
+   <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org/",
-      "@graph": [
+      "@type": "Organization",
+      "@id": "https://www.wedrivepower.com/#organization",
+      "name": "WeDrivePower",
+      "legalName": "WE DRIVE HONGKONG LIMITED",
+      "url": "https://www.wedrivepower.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://www.wedrivepower.com/#logo",
+        "url": "https://www.wedrivepower.com/images/logo.png",
+        "contentUrl": "https://www.wedrivepower.com/images/logo.png",
+        "caption": "WeDrivePower"
+      },
+      "description": "Pemasok motor listrik industri global dan distributor teknik yang berspesialisasi pada motor listrik standar NEMA dan IEC dari Marathon (Regal Rexnord) serta solusi transmisi daya."
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.wedrivepower.com/id/products/marathon-motors-products/#webpage",
+      "url": "https://www.wedrivepower.com/id/products/marathon-motors-products/",
+      "name": "Katalog Produk Motor Listrik Industri Marathon",
+      "description": "Katalog lengkap motor listrik industri Marathon (Regal Rexnord) yang mencakup standar Amerika Utara NEMA Premium (XRI, Globetrotter, IEEE 841), motor inverter VFD Inverter Duty (Black Max, Blue Max, MicroMax), motor tahan ledakan UL/CSA, motor tahan cuci (Washdown), dan standar metrik IEC.",
+      "inLanguage": "id",
+      "publisher": {
+        "@id": "https://www.wedrivepower.com/#organization"
+      },
+      "about": [
         {
-          "@type": "CollectionPage",
-          "name": "Katalog Produk Motor Listrik Industri Marathon",
-          "description": "Katalog lengkap motor listrik industri Marathon (Regal Rexnord) yang mencakup standar NEMA Premium Amerika Utara (XRI, Globetrotter, IEEE 841), VFD Inverter Duty (Black Max, Blue Max, MicroMax), Tahan Ledakan UL/CSA, Washdown, dan standar metrik IEC.",
-          "url": "https://www.wedrivepower.com/id/products/marathon-motors-products/"
+          "@type": "Brand",
+          "name": "Marathon"
         },
         {
           "@type": "Organization",
-          "name": "WE DRIVE HONGKONG LIMITED",
-          "url": "https://www.wedrivepower.com/id/",
-          "logo": "https://www.wedrivepower.com/images/logo.png",
-          "description": "Pemasok motor listrik industri global dan distributor teknik yang mengkhususkan diri pada motor listrik Marathon (Regal Rexnord) standar NEMA dan IEC serta solusi transmisi daya."
+          "name": "Regal Rexnord"
+        }
+      ],
+      "breadcrumb": {
+        "@id": "https://www.wedrivepower.com/id/products/marathon-motors-products/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://www.wedrivepower.com/id/products/marathon-motors-products/#itemlist"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://www.wedrivepower.com/id/products/marathon-motors-products/#itemlist",
+      "name": "Seri Motor Listrik Industri Marathon",
+      "numberOfItems": 5,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Motor Marathon NEMA Premium (XRI, Globetrotter, IEEE 841)",
+          "url": "https://www.wedrivepower.com/id/products/marathon-nema-premium-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Motor Inverter Marathon VFD Inverter Duty (Black Max, Blue Max, MicroMax)",
+          "url": "https://www.wedrivepower.com/id/products/marathon-inverter-duty-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Motor Tahan Ledakan Marathon UL/CSA",
+          "url": "https://www.wedrivepower.com/id/products/marathon-explosion-proof-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Motor Tahan Cuci Marathon (Washdown)",
+          "url": "https://www.wedrivepower.com/id/products/marathon-washdown-motors/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Motor Standar Metrik IEC Marathon",
+          "url": "https://www.wedrivepower.com/id/products/marathon-iec-metric-motors/"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.wedrivepower.com/id/products/marathon-motors-products/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Beranda",
+          "item": "https://www.wedrivepower.com/id/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Produk",
+          "item": "https://www.wedrivepower.com/id/products/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Katalog Produk Motor Listrik Industri Marathon",
+          "item": "https://www.wedrivepower.com/id/products/marathon-motors-products/"
         }
       ]
     }
-    </script>
+  ]
+}
+</script>
 
     <style>
         #main .datacard-wrapper { font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 1440px; margin: 0 auto; padding: 10px 20px; }
