@@ -60,26 +60,42 @@
     </script>
 
     <!-- Schema.org B2B Collection & Organization Structured Data (Zero Ecommerce/Price Tags) -->
-    <script type="application/ld+json">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org/",
-      "@graph": [
+      "@type": "Organization",
+      "@id": "https://www.wedrivepower.com/#organization",
+      "name": "WeDrivePower",
+      "legalName": "WE DRIVE HONGKONG LIMITED",
+      "url": "https://www.wedrivepower.com/",
+      "logo": "https://www.wedrivepower.com/images/logo.png",
+      "description": "ผู้จัดจำหน่ายด้านวิศวกรรมและซัพพลายเออร์ระดับโลกสำหรับมอเตอร์ไฟฟ้าอุตสาหกรรมและระบบส่งกำลังประสิทธิภาพสูง"
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://www.wedrivepower.com/th/products/innomotics-motors-products/#webpage",
+      "url": "https://www.wedrivepower.com/th/products/innomotics-motors-products/",
+      "name": "แคตตาล็อกมอเตอร์ไฟฟ้าอุตสาหกรรม Siemens & Innomotics",
+      "description": "สำรวจแคตตาล็อกมอเตอร์ไฟฟ้า Siemens และ Innomotics ฉบับสมบูรณ์ ครอบคลุมรุ่น SIMOTICS GP/SD 1LE0, 1LE1, 1LE5, เซอร์โวมอเตอร์ SIMOTICS S (1FK7/1FT7) และมอเตอร์กันระเบิด",
+      "publisher": {
+        "@id": "https://www.wedrivepower.com/#organization"
+      },
+      "about": [
         {
-          "@type": "CollectionPage",
-          "name": "แคตตาล็อกมอเตอร์ไฟฟ้าอุตสาหกรรม Siemens & Innomotics",
-          "description": "สำรวจแคตตาล็อกมอเตอร์ไฟฟ้า Siemens และ Innomotics ที่ครอบคลุมทุกรุ่น รวมถึง SIMOTICS GP/SD 1LE0, 1LE1, 1LE5, มอเตอร์เซอร์โว SIMOTICS S (1FK7/1FT7) และมอเตอร์กันระเบิด",
-          "url": "https://www.wedrivepower.com/th/products/innomotics-motors-products/"
+          "@type": "Brand",
+          "name": "Siemens"
         },
         {
-          "@type": "Organization",
-          "name": "WE DRIVE HONGKONG LIMITED",
-          "url": "https://www.wedrivepower.com/",
-          "logo": "https://www.wedrivepower.com/images/logo.png",
-          "description": "ตัวแทนจำหน่ายระดับ B2B สากลสำหรับมอเตอร์ไฟฟ้าอุตสาหกรรม อินเวอร์เตอร์แรงดันต่ำ ระบบเซอร์โว และอุปกรณ์ส่งกำลังทางกล"
+          "@type": "Brand",
+          "name": "Innomotics"
         }
       ]
     }
-    </script>
+  ]
+}
+</script>
 
     <style>
         #main .datacard-wrapper { font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 1440px; margin: 0 auto; padding: 10px 20px; }
