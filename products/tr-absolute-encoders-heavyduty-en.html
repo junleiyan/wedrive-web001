@@ -50,25 +50,79 @@
     </script>
 
     <!-- Schema.org Product Structured Data (Pure B2B, No Ecommerce Price Tags) -->
+  <!-- JSON-LD Structured Data (Inquiry-only CollectionPage, zero hidden price) -->
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org/",
-      "@type": "Product",
-      "name": "TR-Electronic Heavy Duty SL Draw-Wire Linear Encoders",
-      "image": "https://www.wedrivepower.com/images/tr-absolute-encoder-banner.jpg",
-      "brand": {
-        "@type": "Brand",
-        "name": "TR-Electronic"
-      },
-      "sku": "SL3030-HD-00001",
-      "mpn": "TR-HEAVYDUTY-SL",
-      "alternateName": [
-        "TR Heavy Duty Draw-Wire Encoder", "Heavy Duty SL", "SL3030 HD", "SL3050", "Crane Linear Sensor", "Port Container Hoist Encoder"
-      ],
-      "description": "Extreme-duty TR-Electronic draw-wire linear encoders (Heavy Duty SL series). Engineered with high-tension return springs, thick stainless steel cables, and IP65/IP67 protection for port container cranes, mining hoists, and steel mills."
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.wedrivepower.com/#organization",
+          "name": "WeDrivePower",
+          "legalName": "WE DRIVE HONGKONG LIMITED",
+          "url": "https://www.wedrivepower.com/",
+          "logo": "https://www.wedrivepower.com/images/logo.png",
+          "email": "james@wedrivepower.com",
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+86-15502804645",
+            "contactType": "sales"
+          },
+          "sameAs": [
+            "https://www.youtube.com/@junleiyan",
+            "https://www.linkedin.com/in/james-yan-2a4ba22a2/",
+            "https://www.facebook.com/profile.php?id=100084388278281"
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.wedrivepower.com/products/tr-absolute-encoders-heavyduty-en/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.wedrivepower.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Products",
+              "item": "https://www.wedrivepower.com/products/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "TR-Electronic Heavy Duty SL Draw-Wire Linear Encoders",
+              "item": "https://www.wedrivepower.com/products/tr-absolute-encoders-heavyduty-en/"
+            }
+          ]
+        },
+        {
+          "@type": "CollectionPage",
+          "@id": "https://www.wedrivepower.com/products/tr-absolute-encoders-heavyduty-en/#webpage",
+          "url": "https://www.wedrivepower.com/products/tr-absolute-encoders-heavyduty-en/",
+          "name": "TR-Electronic Heavy Duty SL Draw-Wire Linear Encoders",
+          "description": "Extreme-duty TR-Electronic draw-wire linear encoders (Heavy Duty SL series). Engineered with high-tension return springs, thick stainless steel cables, and IP65/IP67 protection for port container cranes, mining hoists, and steel mills.",
+          "inLanguage": "en",
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://www.wedrivepower.com/images/tr-absolute-encoder-banner.jpg"
+          },
+          "publisher": {
+            "@id": "https://www.wedrivepower.com/#organization"
+          },
+          "breadcrumb": {
+            "@id": "https://www.wedrivepower.com/products/tr-absolute-encoders-heavyduty-en/#breadcrumb"
+          },
+          "about": {
+            "@type": "Brand",
+            "name": "TR-Electronic"
+          }
+        }
+      ]
     }
     </script>
-
     <style>
         #main .datacard-wrapper { font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 1440px; margin: 0 auto; padding: 10px 20px; }
         #main .breadcrumb { font-size: 14px; color: #666; margin-bottom: 20px; }
