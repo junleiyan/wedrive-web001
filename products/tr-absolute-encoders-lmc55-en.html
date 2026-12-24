@@ -50,22 +50,77 @@
     </script>
 
     <!-- Schema.org Product Structured Data (Pure B2B, No Ecommerce Price Tags) -->
+  <!-- JSON-LD Structured Data (Inquiry-only CollectionPage, zero hidden price) -->
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org/",
-      "@type": "Product",
-      "name": "TR-Electronic LMC55 & LMC-55 Laser Distance Measurement Systems",
-      "image": "https://www.wedrivepower.com/images/tr-absolute-encoder-banner.jpg",
-      "brand": {
-        "@type": "Brand",
-        "name": "TR-Electronic"
-      },
-      "sku": "LMC55-00001",
-      "mpn": "TR-LMC55-LASER",
-      "alternateName": [
-        "TR Laser Sensor", "LMC55", "LMC-55", "Optical Distance Measurement", "Crane Positioning Laser"
-      ],
-      "description": "High-precision TR-Electronic laser distance measurement systems (LMC55 and LMC-55 series). Non-contact absolute optical positioning up to 240 meters for ASRS stacker cranes, overhead cranes, and steel mill logistics."
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.wedrivepower.com/#organization",
+          "name": "WeDrivePower",
+          "legalName": "WE DRIVE HONGKONG LIMITED",
+          "url": "https://www.wedrivepower.com/",
+          "logo": "https://www.wedrivepower.com/images/logo.png",
+          "email": "james@wedrivepower.com",
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+86-15502804645",
+            "contactType": "sales"
+          },
+          "sameAs": [
+            "https://www.youtube.com/@junleiyan",
+            "https://www.linkedin.com/in/james-yan-2a4ba22a2/",
+            "https://www.facebook.com/profile.php?id=100084388278281"
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.wedrivepower.com/products/tr-absolute-encoders-lmc55-en/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.wedrivepower.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Products",
+              "item": "https://www.wedrivepower.com/products/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "TR-Electronic LMC55 & LMC-55 Laser Distance Measurement Systems",
+              "item": "https://www.wedrivepower.com/products/tr-absolute-encoders-lmc55-en/"
+            }
+          ]
+        },
+        {
+          "@type": "CollectionPage",
+          "@id": "https://www.wedrivepower.com/products/tr-absolute-encoders-lmc55-en/#webpage",
+          "url": "https://www.wedrivepower.com/products/tr-absolute-encoders-lmc55-en/",
+          "name": "TR-Electronic LMC55 & LMC-55 Laser Distance Measurement Systems",
+          "description": "High-precision TR-Electronic laser distance measurement systems (LMC55 and LMC-55 series). Non-contact absolute optical positioning up to 240 meters for ASRS stacker cranes, overhead cranes, and steel mill logistics.",
+          "inLanguage": "en",
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://www.wedrivepower.com/images/tr-absolute-encoder-banner.jpg"
+          },
+          "publisher": {
+            "@id": "https://www.wedrivepower.com/#organization"
+          },
+          "breadcrumb": {
+            "@id": "https://www.wedrivepower.com/products/tr-absolute-encoders-lmc55-en/#breadcrumb"
+          },
+          "about": {
+            "@type": "Brand",
+            "name": "TR-Electronic"
+          }
+        }
+      ]
     }
     </script>
 
