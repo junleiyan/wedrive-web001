@@ -50,22 +50,77 @@
     </script>
 
     <!-- Schema.org Product Structured Data (Pure B2B, No Ecommerce Price Tags) -->
+  <!-- JSON-LD Structured Data (Inquiry-only CollectionPage, zero hidden price) -->
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org/",
-      "@type": "Product",
-      "name": "TR-Electronic SL00 Series Compact Draw-Wire Encoders",
-      "image": "https://www.wedrivepower.com/images/tr-absolute-encoder-banner.jpg",
-      "brand": {
-        "@type": "Brand",
-        "name": "TR-Electronic"
-      },
-      "sku": "SL0003-00001",
-      "mpn": "TR-SL00-COMPACT-WIRE",
-      "alternateName": [
-        "TR Compact Draw-Wire Encoder", "SL00", "SL0001", "SL0002", "SL0003", "SL0005", "Miniature Cable Pull Sensor"
-      ],
-      "description": "Ultra-compact TR-Electronic draw-wire encoders from the SL00 series (1m to 5m measuring lengths). Space-saving spring drum paired with miniature C_V36 or 58mm TR rotary encoders for AGVs, medical lifts, and packaging machinery."
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.wedrivepower.com/#organization",
+          "name": "WeDrivePower",
+          "legalName": "WE DRIVE HONGKONG LIMITED",
+          "url": "https://www.wedrivepower.com/",
+          "logo": "https://www.wedrivepower.com/images/logo.png",
+          "email": "james@wedrivepower.com",
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+86-15502804645",
+            "contactType": "sales"
+          },
+          "sameAs": [
+            "https://www.youtube.com/@junleiyan",
+            "https://www.linkedin.com/in/james-yan-2a4ba22a2/",
+            "https://www.facebook.com/profile.php?id=100084388278281"
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.wedrivepower.com/products/tr-absolute-encoders-sl00-en/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.wedrivepower.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Products",
+              "item": "https://www.wedrivepower.com/products/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "TR-Electronic SL00 Series Compact Draw-Wire Encoders",
+              "item": "https://www.wedrivepower.com/products/tr-absolute-encoders-sl00-en/"
+            }
+          ]
+        },
+        {
+          "@type": "CollectionPage",
+          "@id": "https://www.wedrivepower.com/products/tr-absolute-encoders-sl00-en/#webpage",
+          "url": "https://www.wedrivepower.com/products/tr-absolute-encoders-sl00-en/",
+          "name": "TR-Electronic SL00 Series Compact Draw-Wire Encoders",
+          "description": "Ultra-compact TR-Electronic draw-wire encoders from the SL00 series (1m to 5m measuring lengths). Space-saving spring drum paired with miniature C_V36 or 58mm TR rotary encoders for AGVs, medical lifts, and packaging machinery.",
+          "inLanguage": "en",
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://www.wedrivepower.com/images/tr-absolute-encoder-banner.jpg"
+          },
+          "publisher": {
+            "@id": "https://www.wedrivepower.com/#organization"
+          },
+          "breadcrumb": {
+            "@id": "https://www.wedrivepower.com/products/tr-absolute-encoders-sl00-en/#breadcrumb"
+          },
+          "about": {
+            "@type": "Brand",
+            "name": "TR-Electronic"
+          }
+        }
+      ]
     }
     </script>
 
